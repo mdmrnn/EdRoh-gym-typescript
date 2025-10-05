@@ -2,12 +2,15 @@ import Navbar from "@/scenes/Navbar/Navbar";
 import { useEffect, useState } from "react";
 import { Route, Routes } from "react-router-dom";
 import { SelectedPage } from "@/shared/types";
+import Home from "@/scenes/Home/Home";
+import useMediaQuery from "./hooks/useMediaQuery";
 
 export default function App() {
   const [selectedPage, setSelectedPage] = useState<SelectedPage>(
     SelectedPage.Home,
   );
   const [isTopOfPage, setIsTopOfPage] = useState<boolean>(true);
+  const isAboveMediumScreens = useMediaQuery("(min-width: 1060px)");
 
   useEffect(() => {
     function handleScroll() {
@@ -35,6 +38,11 @@ export default function App() {
               isTopOfPage={isTopOfPage}
               selectedPage={selectedPage}
               setSelectedPage={setSelectedPage}
+              isAboveMediumScreens={isAboveMediumScreens}
+            />
+            <Home
+              setSelectedPage={setSelectedPage}
+              isAboveMediumScreens={isAboveMediumScreens}
             />
           </div>
         }

@@ -3,18 +3,22 @@ import Logo from "@/assets/Logo.png";
 import { useState } from "react";
 import Link from "@/scenes/Navbar/Link";
 import { SelectedPage } from "@/shared/types";
-import useMediaQuery from "@/hooks/useMediaQuery";
 import ActionButton from "@/shared/ActionButton";
 
 type Props = {
   selectedPage: SelectedPage;
   setSelectedPage: (value: SelectedPage) => void;
   isTopOfPage: boolean;
+  isAboveMediumScreens: boolean;
 };
 
-const Navbar = ({ selectedPage, setSelectedPage, isTopOfPage }: Props) => {
+const Navbar = ({
+  selectedPage,
+  setSelectedPage,
+  isTopOfPage,
+  isAboveMediumScreens,
+}: Props) => {
   const [isMenuOpen, setIsMenuOpen] = useState<boolean>(false);
-  const isAboveMediumScreens = useMediaQuery("(min-width: 1060px)");
 
   return (
     <nav>
