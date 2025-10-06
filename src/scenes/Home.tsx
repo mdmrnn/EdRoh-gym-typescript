@@ -1,12 +1,12 @@
 import ActionButton from "@/shared/ActionButton";
 import { SelectedPage } from "@/shared/types";
-import AnchorLink from "react-anchor-link-smooth-scroll";
 import HomePageText from "@/assets/HomePageText.png";
 import HomePageGraphics from "@/assets/HomePageGraphic.png";
 import SponserRedbull from "@/assets/SponsorRedBull.png";
 import SponserForbes from "@/assets/SponsorForbes.png";
 import SponserFotune from "@/assets/SponsorFortune.png";
 import { motion } from "framer-motion";
+import LearnMoreBtn from "@/shared/LearnMoreBtn";
 
 type Props = {
   setSelectedPage: (value: SelectedPage) => void;
@@ -56,13 +56,7 @@ export default function Home({ setSelectedPage, isAboveMediumScreens }: Props) {
             <ActionButton setSelectedPage={setSelectedPage}>
               Join Now
             </ActionButton>
-            <AnchorLink
-              href={`#${SelectedPage.Benefits}`}
-              onClick={() => setSelectedPage(SelectedPage.Benefits)}
-              className="text-primary-500 hover:text-secondary-500 cursor-pointer text-sm font-bold underline"
-            >
-              <p className=" ">Learn More</p>
-            </AnchorLink>
+            <LearnMoreBtn setSelectedPage={setSelectedPage} />
           </motion.div>
         </div>
         <div className="mt-16 flex basis-3/5 md:z-10 md:ml-40">
@@ -79,9 +73,21 @@ export default function Home({ setSelectedPage, isAboveMediumScreens }: Props) {
         <div className="bg-primary-100 h-1/6 w-full py-10">
           <div className="mx-auto w-5/6">
             <div className="flex w-3/5 items-center justify-between gap-8">
-              <img src={SponserRedbull} alt="Sponsor-Redbull" className="" />
-              <img src={SponserForbes} alt="Sponsor-Forbes" className="" />
-              <img src={SponserFotune} alt="Sponsor-Fortune" className="" />
+              <img
+                src={SponserRedbull}
+                alt="Sponsor-Redbull"
+                className="my-auto"
+              />
+              <img
+                src={SponserForbes}
+                alt="Sponsor-Forbes"
+                className="my-auto"
+              />
+              <img
+                src={SponserFotune}
+                alt="Sponsor-Fortune"
+                className="my-auto"
+              />
             </div>
           </div>
         </div>

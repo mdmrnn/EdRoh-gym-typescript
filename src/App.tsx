@@ -1,8 +1,9 @@
-import Navbar from "@/scenes/Navbar/Navbar";
+import Navbar from "@/scenes/navbar/Navbar";
 import { useEffect, useState } from "react";
 import { Route, Routes } from "react-router-dom";
 import { SelectedPage } from "@/shared/types";
-import Home from "@/scenes/Home/Home";
+import Home from "@/scenes/Home";
+import Benefits from "./scenes/benefits/Benefits";
 import useMediaQuery from "./hooks/useMediaQuery";
 
 export default function App() {
@@ -44,6 +45,7 @@ export default function App() {
               setSelectedPage={setSelectedPage}
               isAboveMediumScreens={isAboveMediumScreens}
             />
+            <Benefits setSelectedPage={setSelectedPage} />
           </div>
         }
       />

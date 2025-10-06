@@ -1,7 +1,7 @@
 import { Bars3Icon, XMarkIcon } from "@heroicons/react/24/solid";
 import Logo from "@/assets/Logo.png";
 import { useState } from "react";
-import Link from "@/scenes/Navbar/Link";
+import Link from "@/scenes/navbar/Link";
 import { SelectedPage } from "@/shared/types";
 import ActionButton from "@/shared/ActionButton";
 
