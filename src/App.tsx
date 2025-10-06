@@ -5,6 +5,7 @@ import { SelectedPage } from "@/shared/types";
 import Home from "@/scenes/Home";
 import Benefits from "./scenes/benefits/Benefits";
 import useMediaQuery from "./hooks/useMediaQuery";
+import OurClasses from "./scenes/ourclasses/OurClasses";
 
 export default function App() {
   const [selectedPage, setSelectedPage] = useState<SelectedPage>(
@@ -46,6 +47,7 @@ export default function App() {
               isAboveMediumScreens={isAboveMediumScreens}
             />
             <Benefits setSelectedPage={setSelectedPage} />
+            <OurClasses setSelectedPage={setSelectedPage} />
           </div>
         }
       />
