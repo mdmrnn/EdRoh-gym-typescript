@@ -1,3 +1,4 @@
+import React from "react";
 import HText from "@/shared/HText";
 import { SelectedPage } from "@/shared/types";
 import { motion } from "framer-motion";
@@ -11,16 +12,22 @@ export default function ContactUs({ setSelectedPage }: Props) {
   const inputStyles =
     "w-full bg-primary-300 rounded-lg border-gray-300 px-5 py-3 placeholder-white";
 
+  // type FormData = {
+  //   name: string;
+  //   email: string;
+  //   message: string;
+  // };
+
   const {
     register,
     trigger,
     formState: { errors },
   } = useForm();
 
-  async function handleSubmit(e: any) {
+  async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     const isValid = await trigger();
     if (!isValid) {
-      e.preventDefualt();
+      event.preventDefault();
     }
   }
 
