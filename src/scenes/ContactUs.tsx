@@ -148,7 +148,7 @@ export default function ContactUs({ setSelectedPage }: Props) {
               hidden: { opacity: 0, y: 50 },
               visible: { opacity: 1, y: 0 },
             }}
-            className="relative mt-16 mb-20 md:mt-0"
+            className="relative mt-16 md:mt-0"
           >
             <img
               src={EvolveText}
